@@ -6,7 +6,7 @@ The public site is [https://flintandsteelnetwork.com/](https://flintandsteelnetw
 
 ## Edit the site
 
-Change servers, join steps, ranks, rules, and vote links in [`index.html`](index.html) and [`config.js`](config.js). The page text is in `index.html` so search engines can read it without JavaScript. Keep the addresses in both files the same. Each server also has its own page: `atm10/`, `create-above-and-beyond/`, `vanilla/`, `valheim/`, `palworld/`, `cs2/`, `7-days-to-die/`, `rust/`, `terraria/`, `zomboid/`, `gmod/`, and `dayz/`. Rust joins with the command `client.connect rust.flintandsteelnetwork.com:4311`.
+Change servers, join steps, ranks, rules, and vote links in [`index.html`](index.html) and [`config.js`](config.js). The page text is in `index.html` so search engines can read it without JavaScript. Keep the addresses in both files the same. Each server also has its own page: `atm10/`, `create-above-and-beyond/`, `vanilla/`, `valheim/`, `palworld/`, `cs2/`, `7-days-to-die/`, `rust/`, `terraria/`, `zomboid/`, `gmod/`, `dayz/`, and `l4d2/`. Rust joins with the command `client.connect rust.flintandsteelnetwork.com:4311`.
 
 The arcade at [`arcade/`](arcade/) is a browser page, not a game server. It is separate from the server list and the status feed. Visitors can play the free homebrew ROMs in `arcade/homebrew/` or load a ROM that stays in their browser. Credits and licenses are in [`arcade/homebrew/NOTICES.txt`](arcade/homebrew/NOTICES.txt).
 

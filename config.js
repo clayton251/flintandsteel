@@ -4,7 +4,7 @@
    Use public hostnames only. Do not add LAN IPs or internal hostnames.
 
    Minecraft join addresses are the public SRV names. Do not add a port to those.
-   Palworld, Counter-Strike 2, 7 Days to Die, Terraria, Project Zomboid, Garry's Mod, and DayZ include their public port.
+   Palworld, Counter-Strike 2, 7 Days to Die, Terraria, Project Zomboid, Garry's Mod, DayZ, and Left 4 Dead 2 include their public port.
    Live maps and the public status page are HTTPS hosts with no extra path.
    Link the status page only as https://status.flintandsteelnetwork.com.
 
@@ -14,7 +14,7 @@ window.FNS_CONFIG = {
   name: "Flint and Steel Network",
   tagline: "Strike a spark. Stay for the build.",
   about: "A veteran-run Minecraft and game server network.",
-  lede: "All the Mods 10, Create: Above and Beyond, an open vanilla world, a Valheim crossplay server, a Palworld PvE server, Counter-Strike 2, 7 Days to Die, Rust, Terraria, Project Zomboid, Garry's Mod, and DayZ.",
+  lede: "All the Mods 10, Create: Above and Beyond, an open vanilla world, a Valheim crossplay server, a Palworld PvE server, Counter-Strike 2, 7 Days to Die, Rust, Terraria, Project Zomboid, Garry's Mod, DayZ, and Left 4 Dead 2.",
   discordUrl: "https://discord.gg/zWJfDJQcgP",
   comingSoon: "",
   voteMessage: "Every vote helps keep the servers online.",
@@ -187,10 +187,23 @@ window.FNS_CONFIG = {
       instructions: "Direct Connect or add this address to Favorites. Or search Flint and Steel Network | DayZ Vanilla in the in-game or Steam server browser.",
       note: "Nightly backups and empty-only automatic restarts and updates run around 6:25 AM ET.",
       access: "Open"
+    },
+    {
+      id: "l4d2",
+      name: "Flint and Steel Network | Left 4 Dead 2",
+      code: "L4D2",
+      game: "l4d2",
+      platform: "Co-op campaigns · 4 players",
+      blurb: "Co-op campaigns for up to four survivors. No mods and no password. VAC secure.",
+      address: "l4d2.flintandsteelnetwork.com:4324",
+      connect: "connect l4d2.flintandsteelnetwork.com:4324",
+      instructions: "Open the Left 4 Dead 2 developer console and run this command. Or search Flint and Steel Network | Left 4 Dead 2 in the Steam server browser.",
+      note: "Starts on The Hotel (c1m1) in Dead Center. Find it in Steam > View > Game Servers > Internet, or open the console (~) and run the connect command.",
+      access: "Open"
     }
   ],
   join: {
-    intro: "Modded servers need the matching CurseForge pack and a Discord whitelist. Vanilla is just the address. Valheim is the join code. Palworld is in the community server list. Counter-Strike 2 uses a console connect command. 7 Days to Die is in the in-game server browser. Rust is in the Community tab. Terraria joins by IP. Project Zomboid is in the in-game or Steam server browser. Garry's Mod uses a console connect command or Steam Favorites. DayZ is in the in-game or Steam server browser.",
+    intro: "Modded servers need the matching CurseForge pack and a Discord whitelist. Vanilla is just the address. Valheim is the join code. Palworld is in the community server list. Counter-Strike 2 uses a console connect command. 7 Days to Die is in the in-game server browser. Rust is in the Community tab. Terraria joins by IP. Project Zomboid is in the in-game or Steam server browser. Garry's Mod uses a console connect command or Steam Favorites. DayZ is in the in-game or Steam server browser. Left 4 Dead 2 uses a console connect command or the Steam server browser.",
     tracks: [
       {
         id: "modded",
@@ -310,6 +323,16 @@ window.FNS_CONFIG = {
           "Open DayZ and choose Direct Connect, or add the address to Favorites.",
           "Use dayz.flintandsteelnetwork.com:32783. There is no password.",
           "Or search Flint and Steel Network | DayZ Vanilla in the in-game or Steam server browser."
+        ]
+      },
+      {
+        id: "l4d2",
+        title: "Left 4 Dead 2",
+        detail: "Co-op campaigns for up to 4 players, no password.",
+        steps: [
+          "Open Left 4 Dead 2 and press ~ to open the developer console.",
+          "Run connect l4d2.flintandsteelnetwork.com:4324. There is no password.",
+          "Or search Flint and Steel Network | Left 4 Dead 2 in the Steam server browser."
         ]
       }
     ]
